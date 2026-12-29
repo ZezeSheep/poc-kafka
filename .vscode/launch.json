@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PocKafkaConsumerApplication<br.com.zezesheep-poc-kafka-consumer>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "br.com.zezesheep.poc_kafka_consumer.PocKafkaConsumerApplication",
+            "projectName": "br.com.zezesheep-poc-kafka-consumer",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
